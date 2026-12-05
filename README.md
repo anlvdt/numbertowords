@@ -189,15 +189,6 @@ Cải tiến: VND/USD, song ngữ, Office.js cross-platform, AI Groq, web dashbo
 
 ---
 
-## Ủng hộ / Support
-
-| Phương thức | Tài khoản | Tên |
-|-------------|-----------|-----|
-| **MB Bank** | `0360126996868` | LE VAN AN |
-| **Momo** | `0976896621` | LE VAN AN |
-
----
-
 ## License
 
 MIT License — Free for personal and commercial use.
